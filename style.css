@@ -1,0 +1,13 @@
+*{
+ font-family: "Roboto";
+}
+h1,h2,h3{
+ font-family: "Bebas Neue";
+}
+.liner-btn{
+ 
+width: 150px;
+height: 60px;
+border-radius: 20px;
+background: linear-gradient(180.00deg, rgba(164, 188, 70, 1) 0%,rgba(132.84, 160.44, 24.73, 1) 100%);
+}
